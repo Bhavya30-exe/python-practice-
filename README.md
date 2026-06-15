@@ -12,6 +12,4 @@
 - Web Development
 - Problem Solving
 
-🚀 JEE 2027 Aspirant
-
 📌 Building projects and learning in public
